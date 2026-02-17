@@ -6,13 +6,16 @@ I build modern, user-focused web applications using React and Vite, with strong 
 
 ## 🚀 Featured Projects
 
+### 🌍 LinguaQuest
+Gamified language learning platform (Spanish & Korean A1–C2) built with React + Vite.  
+🔗 https://github.com/anoshzahid-glitch/LinguaQuest
+Demo: https://lingua-quest-ten.vercel.app/
+
+
 ### 🎨 CodeCanvas
 Creative and interactive frontend project focused on fast iteration and clean UI patterns.  
 🔗 https://github.com/anoshzahid-glitch/codecanvas
 
-### 🌍 LinguaQuest
-Gamified language learning platform (Spanish & Korean A1–C2) built with React + Vite.  
-🔗 https://github.com/anoshzahid-glitch/LinguaQuest
 
 ### 😊 MoodMate
 A mood tracking and wellbeing companion app designed with simplicity and usability in mind.  
