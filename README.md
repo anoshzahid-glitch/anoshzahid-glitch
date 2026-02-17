@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Anosh Zahid 👋
 
-<!--
-**anoshzahid-glitch/anoshzahid-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build modern, user-focused web applications using React and Vite, with strong attention to UI/UX and interactive design.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### 🎨 CodeCanvas
+Creative and interactive frontend project focused on fast iteration and clean UI patterns.  
+🔗 https://github.com/anoshzahid-glitch/codecanvas
+
+### 🌍 LinguaQuest
+Gamified language learning platform (Spanish & Korean A1–C2) built with React + Vite.  
+🔗 https://github.com/anoshzahid-glitch/LinguaQuest
+
+### 😊 MoodMate
+A mood tracking and wellbeing companion app designed with simplicity and usability in mind.  
+🔗 https://github.com/anoshzahid-glitch/MoodMate
+
+---
+
+## 🛠 Tech Stack
+React • Vite • JavaScript • CSS • Git • GitHub
